@@ -1,0 +1,6 @@
+redis-cli KEYS "posts:*"
+
+in package.json ( for db seeding)
+"prisma": {
+    "seed": "ts-node prisma/seed.ts"
+  }

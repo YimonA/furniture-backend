@@ -1,0 +1,21 @@
+import express from "express";
+import { register,verifyOtp,confirmPassword,login,logout,forgotPassword,resetPassword,verifyOtpForPassword,authCheck } from "../../controllers/authController";
+import { auth } from "../../middlewares/auth";
+
+const router = express.Router();
+
+router.post("/register", register);
+router.post("/verify-otp", verifyOtp);
+router.post("/confirm-password", confirmPassword);
+router.post("/login", login);
+router.post("/logout", logout);
+
+router.post("/forgot-password", forgotPassword);
+router.post("/verify", verifyOtpForPassword);
+router.post("/reset-password",resetPassword);
+
+router.get("/auth-check",auth,authCheck);
+
+// router.post("/refresh", setRefreshToken);
+
+export default router;

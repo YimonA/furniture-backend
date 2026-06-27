@@ -1,0 +1,1 @@
+{"version":3,"file":"healthController.js","sourceRoot":"","sources":["../../../src/controllers/healthController.ts"],"names":[],"mappings":";;;AAMO,MAAM,WAAW,GAAG,CACzB,GAAkB,EAClB,GAAa,EACb,IAAkB,EAClB,EAAE;IACF,GAAG,CAAC,MAAM,CAAC,GAAG,CAAC,CAAC,IAAI,CAAC;QACnB,OAAO,EAAE,yCAAyC;QAClD,MAAM,EAAE,GAAG,CAAC,MAAM;KACnB,CAAC,CAAC;AACL,CAAC,CAAC;AATW,QAAA,WAAW,eAStB"}

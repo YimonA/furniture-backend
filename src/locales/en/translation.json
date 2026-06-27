@@ -1,0 +1,5 @@
+{
+  "welcome": "welcome to our furniture shop.",
+  "wrongPassword": "Password is wrong.",
+  "changeLan": "Successfully changed language - {{ lang }}."
+}
